@@ -50,7 +50,7 @@ Dieses Projekt analysiert globale Gehaltsdaten aus dem Data-Science- und ML-Bere
 
 ```bash
 # Repository klonen
-git clone https://github.com/soribge/ds-salaries-eda.git
+git clone https://github.com/sorigbe/ds-salaries-eda.git
 cd ds-salaries-eda
 
 # Abhängigkeiten installieren
@@ -81,4 +81,4 @@ ds-salaries-eda/
 
 ---
 
-*Erstellt im Rahmen eines Data-Science-Portfolios. Weitere Projekte: [github.com/soribge](https://github.com/soribge)*
+*Erstellt im Rahmen eines Data-Science-Portfolios. Weitere Projekte: [github.com/sorigbe](https://github.com/sorigbe)*
